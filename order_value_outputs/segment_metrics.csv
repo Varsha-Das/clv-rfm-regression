@@ -1,0 +1,7 @@
+,n,alpha,l1_ratio,cv_r2,cv_mae
+bed_bath_table,9173.0,0.00147,0.3,0.2079,0.4795
+health_beauty,8610.0,0.00464,0.3,0.4914,0.521
+sports_leisure,7492.0,0.0001,0.3,0.3916,0.5043
+computers_accessories,6501.0,0.00464,0.3,0.4252,0.5362
+furniture_decor,6218.0,0.001,0.3,0.2584,0.5155
+housewares,5683.0,0.00046,0.7,0.3987,0.5397

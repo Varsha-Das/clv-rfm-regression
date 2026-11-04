@@ -1,0 +1,6 @@
+segment,n,mean_actual_clv,mean_pred_clv,mean_residual
+Champions,41,40.53,1.62,0.45
+At-risk loyal,63,9.66,0.78,-0.14
+Promising,1200,5.34,0.24,-0.06
+New customers,29550,1.79,0.06,-0.0
+Lost,15943,1.53,0.05,0.0
